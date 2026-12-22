@@ -1,8 +1,8 @@
-# Savunma sanayii oyunu
+# Rise of Defence (eski adres)
 
 Yerli ve milli savunma sanayii oyunu. Hurdadan başla, üssünü kur, Kızılelma'ya ulaş.
 
-**Oyna:** https://defence-indd.github.io/defgame/
+**Oyna:** https://defence-indd.github.io/
 **Instagram:** [@defence_indd](https://instagram.com/defence_indd)
 
 ---
